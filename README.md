@@ -13,8 +13,8 @@ Do you want to build in a classic building grid environment instead? Go ahead! A
 
 ### Download
 
-Github: https://github.com/Earth-And-Moon/Editor-Scenery-Editor
-Spacedock: https://spacedock.info/mod/5003/Editor%20Scenery%20Editor
+- Github: https://github.com/Earth-And-Moon/Editor-Scenery-Editor (has a wiki, read it)
+- Spacedock: https://spacedock.info/mod/5003/Editor%20Scenery%20Editor
 
 ### Dependencies
 None
