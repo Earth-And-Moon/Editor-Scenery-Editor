@@ -11,8 +11,8 @@ None
 
 
 ### Incompatibilities
-Hangar Extender (of course; it modifies internal data and objects that this mod attempts to modify too)
-probably any other mod that extends or modifies the stock editor sceneries
+- Hangar Extender (of course; it modifies internal data and objects that this mod attempts to modify too)
+- probably any other mod that extends or modifies the stock editor sceneries
 
 
 
